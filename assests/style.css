@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.navbar {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 352px;
+  margin-left: 19px;
+  margin-right: 38px;
+  margin-top: 9px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.item:nth-child(1) {
+  margin-right: 12px;
+}
+
+.item,
+.btn {
+  cursor: pointer;
+  color: #169e00;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.btn {
+  color: white;
+  width: 251px;
+  height: 70px;
+  background-color: #169e00;
+  border-radius: 14px;
+  border: none;
+}
+
+.page {
+  background-color: #169e00;
+  text-align: left;
+  color: white;
+  max-width: 1920px;
+  margin: auto;
+}
+
+.content {
+  margin-left: 84px;
+  padding-top: 222px;
+  padding-bottom: 140px;
+  margin-top: 11px;
+}
+
+.heading {
+  font-weight: 700;
+  font-size: 96px;
+  margin-bottom: 20px;
+}
+
+.sub {
+  font-weight: 700;
+  font-size: 40px;
+  margin-bottom: 20px;
+  padding-right: -100px;
+}
+
+.sub2 {
+  font-weight: 700;
+  font-size: 24px;
+  margin-bottom: 42px;
+}
+
+.btn2 {
+  border: none;
+  background-color: white;
+  border-radius: 14px;
+  font-weight: 500;
+  font-size: 32px;
+  color: #169e00;
+  width: 251px;
+  height: 70px;
+  cursor: pointer;
+}
+
+.logo {
+  display: flex;
+  align-items: end;
+}
+
+.navhold {
+  background-color: white;
+  max-width: 1980px;
+  margin: auto;
+}
+
+.container {
+  min-height: 100%;
+  min-width: 100%;
+  margin: auto;
+  background-color: white;
+}
+
+html,
+body {
+  overflow-x: auto;
+  width: 100vw;
+}
+
+.container {
+  width: 1920px;
+  overflow-x: visible;
+  
+}
+
+.navbar,
+.nav,
+.content {
+  flex-wrap: nowrap !important;
+  min-width: max-content;
+}
+
+.item,
+.btn,
+.btn2 {
+  min-width: 0;
+  max-width: 100%;
+  white-space: nowrap;
+  overflow-wrap: break-word;
+}
